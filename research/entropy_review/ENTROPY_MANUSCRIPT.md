@@ -21,7 +21,7 @@ The coefficients are nonnegative integers. The Newton polygon in the \((i,j)\) c
        bi+aj\ge ab,\quad i+j\le a+b-1\}.
 \tag{2}
 \]
-We use the generalized Cohn representation of these numerators and the Newton polygon description proved by Evans, Veselov and Winn. These are the two inputs from the theory of Markov polynomials. Their Section 7 asks whether the entropy depends only on the limiting slope and coordinates, and whether it is strictly concave. [Evans–Veselov–Winn, Theorems 3.2 and 10.1 and Section 7](https://armj.math.stonybrook.edu/Articles/250708-Winn/index.html)
+We use the generalized Cohn representation of these numerators and the Newton polygon description proved by Evans, Veselov and Winn. These are the two inputs from the theory of Markov polynomials. Their Section 7 asks whether the entropy depends only on the limiting slope and coordinates, and whether it is strictly concave. Theorem 1 answers the denominator-growth version of Question 1 and the strict-concavity question on the open polygon. [Evans–Veselov–Winn, Theorems 3.2 and 10.1 and Section 7](https://armj.math.stonybrook.edu/Articles/250708-Winn/index.html)
 
 For \(\alpha\in[0,1]\), define
 \[
@@ -255,6 +255,8 @@ For fixed \(R\), divide by \(b_n\), use the block-frequency limits, and use \(L_
 
 Lemma 2 gives a common complex neighborhood on which the holomorphic functions \(F_{H_n}/b_n\) are locally bounded. Montel's theorem gives convergent holomorphic subsequences there. Any two subsequential limits agree on the open real box by (22). The identity theorem in several variables makes them agree throughout each connected neighborhood. One can apply the one-variable identity theorem successively in the two coordinates to justify this uniqueness from the real box. It follows that the whole sequence converges locally uniformly in the complex neighborhood. The limiting functions from intersecting boxes agree. They define the real analytic function \(f_\alpha\), and Cauchy's formula gives convergence of derivatives. Finally (10), \(L_n/b_n\to1+\alpha\), and derivative convergence prove (23). ∎
 
+**Rational normalization.** For comparison, if the reduced limiting slope is \(r/s\), let \(M_{r/s}\) be the positive transfer product over one period of length \(r+s\) of the limiting rotation coding at the given tilt. Then the limiting pressure per denominator is \(f_{r/s}=s^{-1}\log\rho(M_{r/s})\). The Perron pressure per letter is multiplied by the limiting ratio of word length to denominator; cyclic choices of the start of the period do not alter the Perron root. At a real tilt the period product is positive, so its Perron root controls the per-letter pressure for any positive initial and terminal vectors. For example, at slope \(1/2\) and zero tilt the period is \(AAD\), giving \(f_{1/2}(0)=\frac12\log((15+\sqrt{221})/2)\). This is a normalization check, not a restriction of Proposition 4 to periodic approximating words.
+
 ## 5. Interior saddles and individual coefficients
 
 Use the exponent coordinates
@@ -358,13 +360,21 @@ This is negative definite because \(J\) is invertible.
 
 On a compact subset of \(D_\alpha\), the limiting saddles stay in a compact parameter set. One way to see this directly is to apply the uniform finite bound (27) to compact sets of targets and pass to the limiting saddle. Proposition 4 bounds the Hessian of \(f_\alpha\) above on that parameter set. Equation (33) therefore bounds the Hessian of \(E_\alpha\) above by a fixed negative multiple of the identity. The invertible map \(T_\alpha\) gives the corresponding bound for \(\mathcal H_\alpha\). Integrating this bound along line segments proves strong concavity on every compact convex subset, and finishes Theorem 1. ∎
 
-## 7. Scope and evidence accompanying the manuscript
+## 7. Companion finite-size interior comparison (I1)
+
+**Interior coefficient comparison (companion theorem).** Let \(H\) be any word in \(A,D\) of length \(L\), and let \(c_\nu=[x^{\nu_1}w^{\nu_2}]Q_H(x,w)\), with missing coefficients set to zero. Let \(K_H\) be the convex hull of the exponent support. For every \(0<\delta\le 1\), every lattice point \(\mu\in\operatorname{int}K_H\) with \(\operatorname{dist}(\mu,\partial K_H)\ge\delta L\), and \(L\ge\exp(800/\delta)\), one has \(c_\mu^2>c_{\mu-e}c_{\mu+e}\) in the three directions \(e=(1,0),(1,-1),(0,-1)\). The qualitative eventual result holds for every fixed nonzero lattice direction, with the threshold then allowed to depend on that direction (the proof below uses the same weighted estimate with direction-dependent constants). For the Markov specialization the coordinates are \((i,k)\), where \(k=a+b-1-i-j\).
+
+**Why the local limit estimate is not enough.** Use the saddle at \(\mu\) for all three coefficients. Write \(p_d=\Pr_\lambda(Y=\mu+d)\), \(B_L=\operatorname{Cov}_\lambda(Y)/L\), and let \(\phi\) be the centered characteristic function. Fourier inversion represents \(2p_0-p_e-p_{-e}\) as the torus integral of \(2(1-\cos(e\cdot\theta))\phi(\theta)\), normalized by \((2\pi)^{-2}\). Keep this multiplier in the Gaussian approximation: the integrated cubic remainder is \(O_{\delta,e}(L^{-5/2})\), not merely the unweighted \(O_\delta(L^{-3/2})\). Replacing the multiplier by \((e\cdot\theta)^2\) costs \(O_e(L^{-3})\), and the tails are exponentially small. The resulting main term is \(e^\mathsf{T}B_L^{-1}e/(2\pi L^2\sqrt{\det B_L})\); uniform eigenvalue bounds imply strict positivity for large \(L\). The arithmetic–geometric mean inequality gives \(p_0^2>p_{-e}p_e\), and the identical exponential tilt cancels in the coefficient comparison.
+
+[English quantitative proof, including the explicit constant](I1_QUANTITATIVE_EN.md).
+
+## 8. Scope and evidence accompanying the manuscript
 
 The main theorem concerns interior coefficient sequences with denominators tending to infinity. It includes rational limiting slopes and the endpoint slopes 0 and 1. Its proof gives existence and analyticity on the open scaled polygon. The constants used for the local coefficient estimate are uniform on compact real tilt sets, which correspond to compact sets of interior coefficient coordinates.
 
 The proof uses a common complex neighborhood for all finite words with tilts in a fixed compact box. It does not require periodic words, a mixing hypothesis on the Christoffel coding, or a predetermined saturation result for all lattice points. The fixed-block frequency argument supplies the pressure limit for each limiting slope.
 
-The finite-size coefficient log-concavity problem near the Newton boundary requires additional estimates. This manuscript also leaves the slope dependence of \(\mathcal H_\alpha\) and explicit finite-size thresholds for separate analysis.
+The entropy limit alone implies neither the finite-size comparison in Section 7 nor a comparison at the boundary. The separate [B1 theorem](../../docs/THEOREMS.md#b1-two-residues-of-the-slanted-strip) covers a specified strip for two residue classes, including its first cutoff. This leaves general boundary comparisons and the dependence of \(\mathcal H_\alpha\) on the slope outside the present results.
 
 The source snapshot contains a Lean 4.24.0 replay for the algebraic block bounds and the implication from the tilted probability comparison to a coefficient minor. It also contains exact finite checks of all three-letter boundary configurations and of rotation block frequencies, with floating-point saddle diagnostics labeled separately. These checks accompany the analytic proof and provide reproducible formula checks. The complete complex-analytic and Fourier arguments above have not been formalized in Lean.
 

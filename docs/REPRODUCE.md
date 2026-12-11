@@ -28,3 +28,11 @@ Core replays the interior entropy/interior comparison algebra and transfer diagn
 The fixed-numerator archives used Python 3.12.13, SymPy 1.14.0 (mpmath 1.3.0) and, for a=2, Lean 4.24.0 with the same Mathlib. See the [separate replay summary](../logs/NUMERATOR-ARCHIVES.md).
 
 The rc3 correction adds two algebraic declarations to the existing Jacobi module. The core replay checks both. See [correction and scope](../reviews/CUTOFF-CORRECTION.md) and [standalone compilation log](../logs/CUTOFF-CORRECTION.log). The earlier full replay log is retained as historical evidence for the unchanged source; it does not include the new declarations.
+
+
+### Exact interior I1 supplement
+
+Run `./research/i1_lean/replay.sh /absolute/mathlib /absolute/lean` with
+the pinned Lean 4.24.0 and Mathlib toolchain. See the [I1 proof supplement](../research/i1_lean/README.md)
+for the explicit cutoff, original integer EVW coefficients and replay audit.
+This supplement is separate from the legacy core/extended algebraic replay.

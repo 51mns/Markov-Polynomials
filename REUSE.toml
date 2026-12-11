@@ -20,3 +20,9 @@ path = ["SHA256SUMS", "**/SHA256SUMS", "**/DEPENDENCIES.sha256", "CITATION.cff",
 precedence = "aggregate"
 SPDX-FileCopyrightText = "AIMath contributors"
 SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["research/i1_lean/MODULES.txt", "research/i1_lean/PROJECTION.txt", "research/i1_lean/SHA256SUMS", "research/i1_lean/FIXED-COMMIT.txt", "research/i1_lean/lean-toolchain"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "AIMath contributors"
+SPDX-License-Identifier = "CC0-1.0"

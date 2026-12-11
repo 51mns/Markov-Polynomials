@@ -1,0 +1,3 @@
+'AIMath.Markov.publicEVW_entropy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.publicEVW_entropy_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.publicEVW_integer_entropy_limit' depends on axioms: [propext, Classical.choice, Quot.sound]

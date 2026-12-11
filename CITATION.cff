@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this release under the name AIMath Project."
+title: "The Entropy of Markov Polynomial Coefficients and Partial Log-Concavity Results"
+type: software
+authors:
+  - name: "AIMath Project"
+version: 1.0.0
+repository-code: "https://github.com/51mns/Markov-Polynomials"
+url: "https://github.com/51mns/Markov-Polynomials/releases/tag/v1.0.0"
+abstract: >-
+  This research release gives a sequence-independent entropy limit that is
+  strictly concave and real analytic in the interior coefficient coordinates at
+  each fixed limiting slope. It also gives eventual interior log-concavity and
+  a finite slanted-strip result for two residue classes. The main proofs are
+  handwritten, with supporting algebra checked in Lean. There has been no
+  external peer review. Evans–Veselov–Winn Conjecture 6.3 remains open.
+keywords:
+  - Markov polynomials
+  - entropy
+  - log-concavity
+  - AI-assisted mathematics

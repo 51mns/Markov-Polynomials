@@ -1,0 +1,293 @@
+SHA-256 verified for 119 entries.
+Python 3.14.7
+Mathlib commit f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+
+middle
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'MarkovMiddleBounds.block_variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovMiddleBounds.phase_distance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovMiddleBounds.strict_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovMiddleBounds.tilt_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conditional three-letter witnesses verified in all 32 boundary and word cases.
+Exact rotation-frequency identities: 36 checks.
+3/4 component-fugacity obstruction verified: -3z+11z^2 at j=3.
+Numerical saddle diagnostics (diagonal, horizontal, vertical):
+14/29 point=(19, 7), tilted p0/Gaussian=0.979846, curvature ratios=0.942203,0.891628,0.897252; three exact minors positive.
+21/34 point=(24, 9), tilted p0/Gaussian=0.984510, curvature ratios=0.956182,0.913533,0.918372; three exact minors positive.
+27/64 point=(40, 17), tilted p0/Gaussian=0.990857, curvature ratios=0.971359,0.950977,0.952811; three exact minors positive.
+34/55 point=(39, 14), tilted p0/Gaussian=0.990262, curvature ratios=0.973036,0.943366,0.946178; three exact minors positive.
+53/107 point=(71, 28), tilted p0/Gaussian=0.994803, curvature ratios=0.983893,0.969987,0.971937; three exact minors positive.
+55/89 point=(63, 24), tilted p0/Gaussian=0.994143, curvature ratios=0.983013,0.965654,0.967609; three exact minors positive.
+
+frontier
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'MarkovQuantitative.tube_contraction_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovQuantitative.tube_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovQuantitative.gaussian_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovQuantitative.exponential_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2/3: height 1 at (1, 2), coefficient 4.
+2/11: height 1 at (1, 6), coefficient 4.
+3/5: height 1 at (2, 2), coefficient 4.
+5/7: height 1 at (3, 3), coefficient 4.
+7/17: height 1 at (5, 5), coefficient 4.
+8/13: height 1 at (5, 5), coefficient 4.
+13/18: height 1 at (8, 7), coefficient 4.
+13/34: height 1 at (5, 21), coefficient 4.
+21/34: height 1 at (13, 13), coefficient 4.
+34/55: height 1 at (13, 34), coefficient 4.
+Full tangent gauge, height truncation and thin-strip claims matched direct integer matrix products at 12 fractions.
+
+jacobi
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'MarkovJacobiAlgebra.choose_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.combine_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.quadratic_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.convolution_margin_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.positive_interface_increment_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase A=1 run factorization matched shear numerators in 496 complete numerator polynomials; supplied convolution formula matched 12400 coefficients through n=24.
+Phase A=D-1 run formula matched 496 complete numerator polynomials; independent cut-cost subset oracle matched 329 phase/occupancy polynomials (D<=12).
+All-phase reciprocal reflection matched 6719 occupancies; phase D-1 cross-phase bit-complement matched 495 occupancies.
+A=2 finite search: 20 odd denominators through D=41, 420 occupancies, 10080 actual-series minors through n=24.
+  first numerator log-concavity failure: none
+  first actual-series minor failure: none
+  smallest tested actual-series minor: (144, 3, 1, 1)
+Central slope/occupancy search: 912 minors for A=(D±1)/2, m=(D-1)/2; first failure: none.
+  center D=5, A=2, m=2: g0..g2=(32, 68, 56), Delta(n=1)=17680
+  center D=5, A=3, m=2: g0..g2=(4, 56, 68), Delta(n=1)=3856
+  center D=7, A=3, m=3: g0..g2=(8, 244, 688), Delta(n=1)=66704
+  center D=7, A=4, m=3: g0..g2=(52, 456, 792), Delta(n=1)=349584
+  center D=9, A=4, m=4: g0..g2=(124, 2064, 6644), Delta(n=1)=5914256
+  center D=9, A=5, m=4: g0..g2=(8, 556, 3968), Delta(n=1)=314768
+  center D=11, A=5, m=5: g0..g2=(12, 1520, 18320), Delta(n=1)=2279440
+  center D=11, A=6, m=5: g0..g2=(176, 5644, 36224), Delta(n=1)=36806672
+  center D=13, A=6, m=6: g0..g2=(328, 16956, 169200), Delta(n=1)=305847696
+  center D=13, A=7, m=6: g0..g2=(12, 2704, 56396), Delta(n=1)=7033744
+  center D=15, A=7, m=7: g0..g2=(16, 5804, 181792), Delta(n=1)=32101136
+  center D=15, A=8, m=7: g0..g2=(428, 35472, 563320), Delta(n=1)=1246379792
+Full Markov cutoff: 19 in-cutoff heights match strip coefficients. At D=3, a=10/11, h=10: phase-1 actual/strip=38/40, phase-(D-1) actual/strip=328/328; using actual phase-1 coefficients gives conjugated value 326, not 328.
+Exact phase ±1 first-window corrections: 660; crossing minors: 770.
+Rational t-jets of lambda and boundary/scattering factor: PASS
+Independent full transfers=105, geometric masks=21, dominant-channel evaluations=165: PASS
+Exact equal-block third-order recurrence identities=15: PASS
+Original Cohn-matrix physical strip coefficients=18: PASS
+All q>=m>=1: 30 positive Newton coefficients per minor, constants=(16,144), degree<=10; sha256=a05235b6b040a405452baff010b7f469edab11e6021e1c5f9422e1450a143ebe: PASS
+
+spectral
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'MarkovSpectralAlgebra.residue_jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovSpectralAlgebra.uniform_first_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovSpectralAlgebra.first_resonance_small_cases' depends on axioms: [propext]
+Spectral channel vs state-mask recurrence: 63 reduced phases through D=14; exact in 240 coefficients below the scatter cutoff.
+First exact-polynomial mismatch: (2, 1, 2, 2, (0, 8, 0, 8), (1, 4, 6, 4, 1))
+First mismatch with 1<=m<D: (3, 2, 2, 2, (0, 32, -4, 24, -4), (4, 16, 20, 8))
+Beyond-cutoff mismatches at m=cutoff: 63 (50 interior); at m>cutoff: 374.
+Exact-range equivalence Am<D iff m<cutoff held; equalities for Am>=D: 0; first-cell correction checks: 50.
+Boundary samples (D,A,cutoff; m/equality):
+  (2, 1, 2, [(0, True), (1, True), (2, False)])
+  (3, 1, 3, [(0, True), (1, True), (2, True), (3, False)])
+  (3, 2, 2, [(0, True), (1, True), (2, False), (3, False)])
+  (5, 1, 5, [(0, True), (1, True), (4, True), (5, False)])
+  (5, 2, 3, [(0, True), (1, True), (2, True), (3, False), (4, False), (5, False)])
+  (5, 3, 2, [(0, True), (1, True), (2, False), (4, False), (5, False)])
+  (5, 4, 2, [(0, True), (1, True), (2, False), (4, False), (5, False)])
+  (7, 1, 7, [(0, True), (1, True), (6, True), (7, False)])
+  (7, 2, 4, [(0, True), (1, True), (3, True), (4, False), (6, False), (7, False)])
+  (7, 3, 3, [(0, True), (1, True), (2, True), (3, False), (6, False), (7, False)])
+  (7, 4, 2, [(0, True), (1, True), (2, False), (6, False), (7, False)])
+  (7, 6, 2, [(0, True), (1, True), (2, False), (6, False), (7, False)])
+  (11, 1, 11, [(0, True), (1, True), (10, True), (11, False)])
+  (11, 2, 6, [(0, True), (1, True), (5, True), (6, False), (10, False), (11, False)])
+  (11, 5, 3, [(0, True), (1, True), (2, True), (3, False), (10, False), (11, False)])
+  (11, 6, 2, [(0, True), (1, True), (2, False), (10, False), (11, False)])
+  (11, 10, 2, [(0, True), (1, True), (2, False), (10, False), (11, False)])
+Scatter spacing examples (D,A,positions,zero-gaps,cutoff):
+  (11,1,[0],[10],11)
+  (11,2,[0, 5],[4, 5],6)
+  (11,5,[0, 2, 4, 6, 8],[1, 1, 1, 1, 2],3)
+  (11,10,[0, 1, 2, 3, 4, 5, 6, 7, 8, 9],[0, 0, 0, 0, 0, 0, 0, 0, 0, 1],2)
+Independent cut-cost subset oracle: 27 phases and 203 occupancies matched; G_m(1)=4^m*C(D,m) at every tested boundary.
+Coefficient-property search: 323 phases, 6719 occupancies through D=32.
+  first ordinary coefficient-LC failure: none
+  first stronger Newton/real-rootedness-necessary failure: (5, 2, 2, 1, 3, 9248, 10752, (32, 68, 56, 4))
+Dominant numerator certificate: 5082 positive of 5346 Newton coefficients, all constants positive.
+First-resonance smoothed certificate: 5520 positive of 5796 Newton coefficients, all constants positive.
+Integer shear checks: 450 dominant occupancies and 203 first resonances.
+All-depth bound A=2, m=1: D >= 3 (2 positive-leading polynomials).
+All-depth bound A=3, m=3: D >= 10 (12 positive-leading polynomials).
+All-depth bound A=4, m=5: D >= 21 (22 positive-leading polynomials).
+All-depth bound A=2, m=10: D >= 21 (47 positive-leading polynomials).
+Exact phase-one decomposition cross term at (D,A,m,n)=(27,2,12,3): -2722974235520.
+First-interface Laurent matrix identity: 528 exact blocks, including 183 wrap terms.
+
+normalized
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'MarkovNormalizedAlgebra.symmetric_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovNormalizedAlgebra.kernel_derivative_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovNormalizedAlgebra.tilted_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovNormalizedAlgebra.tilt_numerical_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovNormalizedAlgebra.binomial_margin_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exact signed cutoff: 180 Laurent products, 1640 nonzero coefficients (754 positive).
+All factorial minors for A=2, m=1: D >= 3 (2 exact polynomial certificates).
+All factorial minors for A=2, m=2: D >= 5 (6 exact polynomial certificates).
+All factorial minors for A=3, m=3: D >= 10 (10 exact polynomial certificates).
+All factorial minors for A=4, m=5: D >= 21 (18 exact polynomial certificates).
+All factorial minors for A=2, m=10: D >= 21 (38 exact polynomial certificates).
+All factorial minors for A=10, m=10: D >= 101 (38 exact polynomial certificates).
+Universal order-four differential identities in Z[A,D,u]: PASS
+derivative: monomials=113, degree=11, constant=84480, minimum_coefficient=16; PASS
+c0: monomials=89, degree=10, constant=44049, minimum_coefficient=8; PASS
+resultant: monomials=515, degree=21, constant=9119127825, minimum_coefficient=256; PASS
+m2: monomials=12, degree=4, constant=65, minimum_coefficient=8; PASS
+Combined first-ULC certificate sha256=cdf24494249cf769dbf9899f8d50582a8d5104258b22cd81e71d515694c6c5bc
+Rational t-jets of lambda and boundary/scattering factor: PASS
+Independent rational jets and positive transfers: 252 cases; geometric subset oracles: 9; large probes: 3; minimum first ULC slack=16; PASS
+First-resonance principal-channel obstruction (A,m,D)=(2,2,3): g=(32,-4,24), first ULC slack=-1520; PASS
+First ULC and normalized n=1: all integer A>=2,m>=1,D>A*m. PASS
+No all-j numerator ULC or all-n normalized-LC theorem is asserted.
+First resonance, normalized n=1: 18 finite boundary certificates, minimum 1152; general inequality elsewhere.
+First resonance, normalized n=2: 21573/22137 positive Newton coefficients, all nonnegative, all constants positive.
+Generic implication counterexample g=(1, 10, 100): normalized delta_1 < 0 for 
+  (M,n,integer slack) = [(3, 1, -440), (4, 1, -750), (5, 1, -1140), (8, 1, -2790)].
+Seeded positive LC triples: 1/300 failed normalized LC at M=3; first=((6, 20, 66), (1, -416)).
+Independent subset oracle: 27 reduced phases, 176 occupancy numerators matched exactly (D<=9).
+Phase reflection A<->D-A: 149 exact numerator reversals matched.
+Markov phase sweep (all occupancies): 627 phases, 19020 rows, 228240 exact normalized minors through n<=12 (per-row bound).
+  ordinary numerator-LC failure: none
+  j!g_j-LC failure: none; smallest slack=(4, 2, 1, 2)
+  reflected factorial-LC failure: none; smallest slack=(96, 3, 1, 2)
+  normalized Q minor failure: none
+Markov phase sweep (all occupancies): 16 phases, 1168 rows, 195424 exact normalized minors through n<=458 (per-row bound).
+  ordinary numerator-LC failure: none
+  j!g_j-LC failure: none; smallest slack=(94, 47, 2, 47)
+  reflected factorial-LC failure: none; smallest slack=(38160, 47, 2, 46)
+  normalized Q minor failure: none
+
+parallel10
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'MarkovCampaignAlgebra.shifted_kernel_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovCampaignAlgebra.coupling_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovCampaignAlgebra.maximal_switch_slack' depends on axioms: [propext, Quot.sound]
+'MarkovCampaignAlgebra.relative_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovCampaignAlgebra.full_cutoff_contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+Python 3.14.7
+
+parallel10/01_factorial/verify.py
+A=3, D=7, m=2, j=1: stratum_ULC=-512, full_ULC=5776; PASS
+A=4, D=9, m=3, j=3: stratum_ULC=-20480, full_ULC=4182912; PASS
+A=5, D=11, m=4, j=4: stratum_ULC=-720896, full_ULC=734163264; PASS
+A=6, D=13, m=5, j=6: stratum_ULC=-18874368, full_ULC=136733265024; PASS
+A=7, D=15, m=6, j=7: stratum_ULC=-469762048, full_ULC=17536917183424; PASS
+A=8, D=17, m=7, j=9: stratum_ULC=-10468982784, full_ULC=2474761105652544; PASS
+A=9, D=19, m=8, j=10: stratum_ULC=-227633266688, full_ULC=289012253152916640; PASS
+A=10, D=21, m=9, j=12: stratum_ULC=-4672924418048, full_ULC=36937932540123892224; PASS
+Direct geometric states matched 8 phases, 216 maximal-transition subsets.
+Fixed source verifier sha256=551313ef2958eb18f19321207c072516623604e073c61fea9b6aa205873c08c6
+Diagnostic checksum=272900a5da64e9ae2ac5c6d43263566280651774c6015fb15afb186628031294
+All-m conclusion: fixed-transition strata are not factorial-LC.
+No counterexample to the complete actual Christoffel numerator is asserted.
+
+parallel10/01_factorial/verify_runs.py
+Maximal-run formulas and complete cyclic/source coefficients: 38 lower-degree cases; unattained run bounds=0; PASS
+Direct one-long-gap subfamily at (A,D,m)=(5,14,6): Tshort=256, Tlong=768, ratio=3; PASS
+At the same phase, h=2 has no basic-bound stratum; the scarce-short-gap bound gives the attained maximum one run. PASS
+m=6, A=m^3, D=3A-1, n=1: Tlong/Tshort=645/848; PASS
+m=9, A=m^3, D=3A-1, n=2: Tlong/Tshort=546/361; PASS
+m=12, A=m^3, D=3A-1, n=3: Tlong/Tshort=15543/6872; PASS
+m=15, A=m^3, D=3A-1, n=4: Tlong/Tshort=5061/1681; PASS
+Finite diagnostic checksum=684de60e3f1d522e6b75e87863f758fe88bc94ed2d89ef2afb87f7124f4f88f3
+All-parameter results are the run-budget proof and exact family formulas.
+No normalized-LC or factorial-LC counterexample is asserted.
+
+parallel10/03_direct_verify.py
+m=2 reflected=False: terms=87, degree=9, z-degree=5, constant=81216, negative=0, sha256=460153cbbf1f813836dd9b16e7e208ec5316e8b0ed82497a93e12e77f1b7396b
+m=2 reflected=True: terms=90, degree=9, z-degree=5, constant=41472, negative=0, sha256=9aa9542a05bde4525cd83abbf18cc9ae92b197c590d873bdbc6bed0e235a36b6
+m=2 independent subset agreement: 358 phases; exact minor diagnostics: 12172
+m=3 principal reflected=False n=1: terms=18, degree=6, z-degree=0, constant=197913600, negative=0, sha256=ea2712d3b30fc0fa8f367c417523699447a0d9ccfecbe27319940cadd4c2f1e0
+m=3 principal reflected=False n>=2: terms=277, degree=15, z-degree=9, constant=9299635200, negative=0, sha256=f289f954344038c5695bc7d46e1694d0f6570a60cf2080263fa235dfb55fbf75
+m=3 principal reflected=True: terms=267, degree=15, z-degree=9, constant=48614400, negative=0, sha256=92b425f57cba14dc8a47c441228f74ef2be8f1773a8969f0d956c82c6a6d4f6b
+m=3 resonance reflected=False: terms=280, degree=15, z-degree=9, constant=329932800, negative=0, sha256=aa24b3745452383c1f2cf399a9adfa709a81f64202e9f1724af5b5c03796dfaf
+m=3 resonance reflected=True: terms=280, degree=15, z-degree=9, constant=1247616000, negative=0, sha256=f08338a8d5109481f165446b3d833a207dbd242fae689e037d89d4dd8049f84a
+m=3 independent subset agreement: 238 phases; exact minor diagnostics: 7140
+
+parallel10/04_channels_verify.py
+Cyclic trace equals literal subsets: 22 reduced phases through D=11.
+All-channel cyclic expansion: 420 spectral words, exact at every occupancy.
+High-order cancellation and exact first derivative coefficient: 130 rows.
+First correction-quotient with a negative coefficient at m<=D/2: (6, 5, 3, 2, [(0, Fraction(12, 1)), (1, Fraction(204, 1)), (2, Fraction(-124, 1)), (3, Fraction(36, 1))]).
+Single nonprincipal channel at (D,A,m,I)=(6,5,3,{0}): F=(56,80,112), ordinary minor=128, normalized minor=-1832/441.
+Whole Markov row at the same point: normalized minor=585439/441>0.
+
+parallel10/05_gaps_verify.py
+Exact rational partition checks: 48; epsilon positions also matched.
+Full integer lattice span: 28 fixed-endpoint sectors, lengths 4..10.
+Exact integer first-strip diagonal minors: 1296, no failures.
+Approximate saddle diagnostics (target occupancy 0.5, height ratio 1):
+  D=  129, r=2, n= 11: E(M)/D=0.5447886, E(V)/n=1.0317032, eig(Cov(cM,V))/n=(0.442973,0.542622)
+  D=  513, r=2, n= 22: E(M)/D=0.5226435, E(V)/n=1.0077648, eig(Cov(cM,V))/n=(0.468713,0.516125)
+  D= 2049, r=2, n= 45: E(M)/D=0.5111004, E(V)/n=1.0019636, eig(Cov(cM,V))/n=(0.483164,0.507677)
+  D= 8193, r=2, n= 90: E(M)/D=0.5055542, E(V)/n=1.0004882, eig(Cov(cM,V))/n=(0.491359,0.503576)
+  D=32769, r=2, n=181: E(M)/D=0.5027623, E(V)/n=1.0001224, eig(Cov(cM,V))/n=(0.495584,0.501764)
+Numerical scale diagnostics: 17; finite calibration only.
+
+parallel10/06_cutoff_verify.py
+Uncompressed elementary-shear oracle matched 528 actual coefficients.
+q=1, cone=small_complement_phase: all-D positive, degree=4, nonzero_terms=12, sha256=73f6ce53e81937309ed28f476e213f73d94134d62578dc5b1ecf501159a1dc2e.
+q=1, cone=large_complement_phase: all-D positive, degree=2, nonzero_terms=6, sha256=33f41c3beec3b3c189022d7fbaf7dd288579fa864d3d731598135e421a8b206e.
+q=2, cone=small_complement_phase: all-D positive, degree=6, nonzero_terms=25, sha256=0a99deb16636919f1e7e9f6ce025049d319590d9ec2c00f502cc57760ef7f303.
+q=2, cone=large_complement_phase: all-D positive, degree=4, nonzero_terms=15, sha256=37802bf4562f5c11232471ce59bbbeb53953bfe8f9274088ed845389420b0d07.
+q=3, cone=small_complement_phase: all-D positive, degree=8, nonzero_terms=42, sha256=7838113f1de7b1a5f485162be6b21558ff791624da309e3fb2da29b022342049.
+q=3, cone=large_complement_phase: all-D positive, degree=6, nonzero_terms=28, sha256=2ebaac3e16cdaf4e2196e7ba7005b68b55d0642655c65baab6bc7bfc208a4992.
+q=4, cone=small_complement_phase: all-D positive, degree=10, nonzero_terms=63, sha256=2680a3d1e8e9e0416a5412130ba73fe2c3eeb3e1b73f90cf795cc6c3aa944346.
+q=4, cone=large_complement_phase: all-D positive, degree=8, nonzero_terms=45, sha256=3cea1977d22cb513213fadd8d921bbd26ad4464a31772b8b1387c4d12a3ddac0.
+q=5, cone=small_complement_phase: all-D positive, degree=12, nonzero_terms=88, sha256=42d77a33e9fdb2c57b8fd5acaf36b5a55d8a0996fcd132f10960e532223ff972.
+q=5, cone=large_complement_phase: all-D positive, degree=10, nonzero_terms=66, sha256=e0ffdd4d92e83cb402fbfee4036269fdd965f05c57e09099e49743a2ccc3e244.
+q=6, cone=small_complement_phase: all-D positive, degree=14, nonzero_terms=117, sha256=09e27e9bd73f5e0eac38690dd739e3c227a2f8cbcf3f49b4c34816d1e714a1a3.
+q=6, cone=large_complement_phase: all-D positive, degree=12, nonzero_terms=91, sha256=b27d98cb82368f358743edc92061b260c9243998e159fdcdb74561c44d8aa354.
+q=7, cone=small_complement_phase: all-D positive, degree=16, nonzero_terms=150, sha256=578a84b094da5ccedf9ef5da88a8f44bd4de1165b34b7dfb911dc70418d67157.
+q=7, cone=large_complement_phase: all-D positive, degree=14, nonzero_terms=120, sha256=78b79a69f4634d0510f9e4e1db3761bc890e161161a2660139d9e1b14ad88341.
+q=8, cone=small_complement_phase: all-D positive, degree=18, nonzero_terms=187, sha256=3497248ad54a77000f2a85ae586d05e3bd9352bbba6fb1fa216b7d2e0231bdc8.
+q=8, cone=large_complement_phase: all-D positive, degree=16, nonzero_terms=153, sha256=f6388d7f7896c2689a54ee338de3d12784578b32ee4fcf423dc0c042ba95f7ab.
+q=9, cone=small_complement_phase: all-D positive, degree=20, nonzero_terms=228, sha256=43ff38450ee60ff7d6c5d3b8ab1d5c872c19ccf83aa7394fac6d31b883bbf722.
+q=9, cone=large_complement_phase: all-D positive, degree=18, nonzero_terms=190, sha256=8394fea67f73a9563347520657ee4cda45906cdd2117bb1e256a24eac65b9d7f.
+q=10, cone=small_complement_phase: all-D positive, degree=22, nonzero_terms=273, sha256=3ab372d273f7c2e943f9984f618b573feffe9d222fa643c307f38b74e3d12ae3.
+q=10, cone=large_complement_phase: all-D positive, degree=20, nonzero_terms=231, sha256=5d48308311575da60c437ecceb7380abdd4f9241e3a354b9bb8d22530117e707.
+q=11, cone=small_complement_phase: all-D positive, degree=24, nonzero_terms=322, sha256=09ee42811e8d34ecab736478b4373e5b4549a15c63ceb2290cae253851f64f02.
+q=11, cone=large_complement_phase: all-D positive, degree=22, nonzero_terms=276, sha256=7af9c3b94c22ce61219671a7187df4ea609a82295353a6618e2d7ef72b940104.
+q=12, cone=small_complement_phase: all-D positive, degree=26, nonzero_terms=375, sha256=432da4f81464fcb3bd1edf6254df8d9f33c0470ecca9ed0d9ccecfd1a152c79b.
+q=12, cone=large_complement_phase: all-D positive, degree=24, nonzero_terms=325, sha256=6ece6594fd247ccbd616ed63900dabf1b70931fc0b0bd284bdd57e736e7e0bcc.
+q=13, cone=small_complement_phase: all-D positive, degree=28, nonzero_terms=432, sha256=eea349b02f26e163cc7cb1009f0187adc81aabf73e9c25e3c002298dca983524.
+q=13, cone=large_complement_phase: all-D positive, degree=26, nonzero_terms=378, sha256=89745591da31a63fb89e96dfcaaf174c74f3388c7e732991b860183e842c389f.
+
+parallel10/08_thin_probe.py
+PASS 1
+PASS 2
+PASS 3
+PASS 4
+PASS 5
+PASS 6
+PASS 7
+PASS 8
+PASS 9
+PASS 10
+PASS 11
+PASS 12
+Exact rational spline diagnostics: 22748 curvature and 22280 occupancy comparisons passed.
+
+parallel10/09_exact_transfer.py
+Independent state transfer vs subset oracle: 41 phases, 326 (D,A,m) rows matched exactly through D=11.
+First p=2m factorial-LC obstruction with m>=3 through D=9: (D,A,m)=(9,4,3), j=2, slack=-4096.
+  max-switch stratum=(0, 64, 128, 192, 256, 0, 0); actual G=(12, 616, 1704, 1936, 1036, 72, 0); actual factorial failure=None.
+Family D=2m+3,A=m+1 (m=3..8), stratum/actual failures: [(3, 9, 4, (2, -4096), None), (4, 11, 5, (2, -65536), None), (5, 13, 6, (4, -4194304), None), (6, 15, 7, (4, -67108864), None), (7, 17, 8, (5, -805306368), None), (8, 19, 9, (5, -12884901888), None)]
+Sparse resonances: 105 exact phases (D in 31,47,73,101,113; m=3..8; nu=2..m-1).
+  normalized minor failure at n<nu: none
+  actual factorial-LC failure: none
+  smallest exact low-depth delta: (Fraction(55743497, 68), 31, 29, 8, 7, 1, 28540670464)
+  largest exact TV from nu+Bin(m,1-A/D): (Fraction(967599573513647123, 3647153123690102784), 31, 29, 8, 7, Fraction(1, 1))
+  largest TV among cases with a nontrivial coupling bound: (Fraction(345690002620187763462390461, 2958318003716982508888760320), 101, 95, 8, 7, Fraction(100, 101))
+  Verified coupling bound TV <= min(1,(3m^2+m)/(2D)); on no endpoint/adjacent collision, J=nu+m-X with X hypergeometric.
+Large sparse anchor (D,A,m,nu,q)=(1001,939,8,7,1):
+  TV=219115222387241544645675786489234225461749/16711705947717012098719450994898500334336000 < exact coupling bound=100/1001; total mass below nu=39054747549261923543/4741483009590852096000.
+  Index-zero atom g_0/G(1)=101/79656914561126315212800 with g_0=2020.
+  all n<nu normalized minors positive: ((1, Fraction(121839802931817, 68)), (2, Fraction(1254606665279165934425, 3468)), (3, Fraction(2703757880870190777230462825, 98838)), (4, Fraction(170195854261616590449743417751097, 208658)), (5, Fraction(82239006066493253802262612406585794339, 8763636)), (6, Fraction(25067183923949450904465981153193205605575173, 674799972)))
+
+Replay extended PASS

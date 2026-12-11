@@ -1,0 +1,15 @@
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'MarkovMiddleBounds.block_variance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovMiddleBounds.phase_distance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovMiddleBounds.strict_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovMiddleBounds.tilt_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+Conditional three-letter witnesses verified in all 32 boundary and word cases.
+Exact rotation-frequency identities: 36 checks.
+3/4 component-fugacity obstruction verified: -3z+11z^2 at j=3.
+Numerical saddle diagnostics (diagonal, horizontal, vertical):
+14/29 point=(19, 7), tilted p0/Gaussian=0.979846, curvature ratios=0.942203,0.891628,0.897252; three exact minors positive.
+21/34 point=(24, 9), tilted p0/Gaussian=0.984510, curvature ratios=0.956182,0.913533,0.918372; three exact minors positive.
+27/64 point=(40, 17), tilted p0/Gaussian=0.990857, curvature ratios=0.971359,0.950977,0.952811; three exact minors positive.
+34/55 point=(39, 14), tilted p0/Gaussian=0.990262, curvature ratios=0.973036,0.943366,0.946178; three exact minors positive.
+53/107 point=(71, 28), tilted p0/Gaussian=0.994803, curvature ratios=0.983893,0.969987,0.971937; three exact minors positive.
+55/89 point=(63, 24), tilted p0/Gaussian=0.994143, curvature ratios=0.983013,0.965654,0.967609; three exact minors positive.

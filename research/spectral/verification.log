@@ -1,0 +1,45 @@
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'MarkovSpectralAlgebra.residue_jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovSpectralAlgebra.uniform_first_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovSpectralAlgebra.first_resonance_small_cases' depends on axioms: [propext]
+Spectral channel vs state-mask recurrence: 63 reduced phases through D=14; exact in 240 coefficients below the scatter cutoff.
+First exact-polynomial mismatch: (2, 1, 2, 2, (0, 8, 0, 8), (1, 4, 6, 4, 1))
+First mismatch with 1<=m<D: (3, 2, 2, 2, (0, 32, -4, 24, -4), (4, 16, 20, 8))
+Beyond-cutoff mismatches at m=cutoff: 63 (50 interior); at m>cutoff: 374.
+Exact-range equivalence Am<D iff m<cutoff held; equalities for Am>=D: 0; first-cell correction checks: 50.
+Boundary samples (D,A,cutoff; m/equality):
+  (2, 1, 2, [(0, True), (1, True), (2, False)])
+  (3, 1, 3, [(0, True), (1, True), (2, True), (3, False)])
+  (3, 2, 2, [(0, True), (1, True), (2, False), (3, False)])
+  (5, 1, 5, [(0, True), (1, True), (4, True), (5, False)])
+  (5, 2, 3, [(0, True), (1, True), (2, True), (3, False), (4, False), (5, False)])
+  (5, 3, 2, [(0, True), (1, True), (2, False), (4, False), (5, False)])
+  (5, 4, 2, [(0, True), (1, True), (2, False), (4, False), (5, False)])
+  (7, 1, 7, [(0, True), (1, True), (6, True), (7, False)])
+  (7, 2, 4, [(0, True), (1, True), (3, True), (4, False), (6, False), (7, False)])
+  (7, 3, 3, [(0, True), (1, True), (2, True), (3, False), (6, False), (7, False)])
+  (7, 4, 2, [(0, True), (1, True), (2, False), (6, False), (7, False)])
+  (7, 6, 2, [(0, True), (1, True), (2, False), (6, False), (7, False)])
+  (11, 1, 11, [(0, True), (1, True), (10, True), (11, False)])
+  (11, 2, 6, [(0, True), (1, True), (5, True), (6, False), (10, False), (11, False)])
+  (11, 5, 3, [(0, True), (1, True), (2, True), (3, False), (10, False), (11, False)])
+  (11, 6, 2, [(0, True), (1, True), (2, False), (10, False), (11, False)])
+  (11, 10, 2, [(0, True), (1, True), (2, False), (10, False), (11, False)])
+Scatter spacing examples (D,A,positions,zero-gaps,cutoff):
+  (11,1,[0],[10],11)
+  (11,2,[0, 5],[4, 5],6)
+  (11,5,[0, 2, 4, 6, 8],[1, 1, 1, 1, 2],3)
+  (11,10,[0, 1, 2, 3, 4, 5, 6, 7, 8, 9],[0, 0, 0, 0, 0, 0, 0, 0, 0, 1],2)
+Independent cut-cost subset oracle: 27 phases and 203 occupancies matched; G_m(1)=4^m*C(D,m) at every tested boundary.
+Coefficient-property search: 323 phases, 6719 occupancies through D=32.
+  first ordinary coefficient-LC failure: none
+  first stronger Newton/real-rootedness-necessary failure: (5, 2, 2, 1, 3, 9248, 10752, (32, 68, 56, 4))
+Dominant numerator certificate: 5082 positive of 5346 Newton coefficients, all constants positive.
+First-resonance smoothed certificate: 5520 positive of 5796 Newton coefficients, all constants positive.
+Integer shear checks: 450 dominant occupancies and 203 first resonances.
+All-depth bound A=2, m=1: D >= 3 (2 positive-leading polynomials).
+All-depth bound A=3, m=3: D >= 10 (12 positive-leading polynomials).
+All-depth bound A=4, m=5: D >= 21 (22 positive-leading polynomials).
+All-depth bound A=2, m=10: D >= 21 (47 positive-leading polynomials).
+Exact phase-one decomposition cross term at (D,A,m,n)=(27,2,12,3): -2722974235520.
+First-interface Laurent matrix identity: 528 exact blocks, including 183 wrap terms.

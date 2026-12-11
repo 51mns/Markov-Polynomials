@@ -1,0 +1,35 @@
+# Statements and proof scope
+
+Write \(P_{a/b}(u,v,w)=\sum A_{ij}u^iv^jw^{a+b-1-i-j}\) for the ordinary Evans–Veselov–Winn Markov numerator, \(0<a<b\) reduced. Use the adjacent directions \((1,0),(0,1),(1,-1)\) in \((i,j)\). A comparison at a point with a neighbor outside the support uses zero for that neighbor. [Definitions and Cohn representation](https://armj.math.stonybrook.edu/Articles/250708-Winn/index.html)
+
+## E1. Interior entropy
+
+Fix \(\alpha\in[0,1]\). Define
+\[
+ \mathcal N_\alpha=\{(\xi,\eta):\xi>0,\ \eta>0,\ 
+          \xi+\alpha\eta>\alpha,\ \xi+\eta<1+\alpha\}.
+\]
+If reduced \(a_n/b_n\to\alpha\), \(b_n\to\infty\), and
+\((i_n/b_n,j_n/b_n)\to(\xi,\eta)\in\mathcal N_\alpha\), then the corresponding coefficients are eventually positive and
+\[
+ \lim_{n\to\infty} b_n^{-1}\log A_{i_nj_n}(a_n/b_n)
+   = \mathcal H_\alpha(\xi,\eta).
+\]
+The limit is independent of the sequences under these hypotheses. In the two coefficient coordinates, for fixed \(\alpha\), \(\mathcal H_\alpha\) is real analytic with a negative definite Hessian. The scope is the open scaled polygon. [Complete proof](../research/entropy_review/ENTROPY_MANUSCRIPT.md) · [Internal proof review](../reviews/ENTROPY.md)
+
+## I1. Eventual interior log-concavity
+
+Let \(H\) be an \(A,D\) word as in the transfer representation, \(L=|H|\), and \(d\) the Euclidean distance of an integer coefficient point to the boundary of the finite Newton polygon in \((i,k)\), where \(k=a+b-1-i-j\) for Markov numerators. For each fixed \(\delta>0\), the three adjacent minors are strictly positive for all sufficiently large \(L\) and \(d\ge\delta L\), with a threshold uniform over the words. A sufficient explicit bound for \(0<\delta\le1\) is \(L\ge \exp(800/\delta)\). The directions in \((i,k)\) are \((1,0),(1,-1),(0,-1)\). The finite comparison follows from the centered weighted Fourier difference. [Full proof](../research/middle/REPORT_JA.md) · [Explicit bound](../research/frontier/QUANTITATIVE_JA.md) · [Internal proof review](../reviews/ENTROPY.md)
+
+## B1. Two residues of the slanted strip
+
+Let \(D=b-a\), \(2\le D<a\), \(a\equiv1\) or \(-1\pmod D\), and \(h=bi+aj-ab\). At every supported center with \(0<h<a\), the three adjacent minors are strictly positive. This includes the first cutoff \(h+D\ge a\) when it occurs. For \(1\le m<D\) the phase-\(+1\) strip numerator has a Jacobi factorization with negative real roots, and the phase-\(-1\) numerator is its coefficient reversal. The cutoff proof uses the actual neighbor coefficient at the correct tangential location. [Factorization](../research/jacobi/REPORT_JA.md) · [Cutoff proof](../research/jacobi/INTERFACE_JA.md) · [Internal proof review](../reviews/BOUNDARY.md)
+
+## Supporting material
+
+- [Transfer identities and diagonal derivations](../research/REPORT_JA.md) give the two-state and Farey context. The separate third- and fourth-diagonal derivations are recorded as supporting material.
+- [Arbitrary-phase channel identities](../research/spectral/CHANNELS_JA.md), [all-channel cyclic expansion](../research/parallel10/04_channels_JA.md), and [normalization preservation](../research/normalized/POISSON_JA.md) describe the exact transfer structure.
+- [Quantified high strip quotients](../research/normalized/DEEP_JA.md), [sparse occupancy](../research/parallel10/00_SPARSE_JA.md), [large denominator gaps](../research/parallel10/00_GAPS_RATIO_JA.md), and [thin-slope comparison](../research/parallel10/00_THIN_CLOSURE_JA.md) state additional bounded or asymptotic scopes. These retain the research-level reviews and the hypotheses in the individual notes.
+- [Finite Newton certificate example](../research/jacobi/PHASE_TWO_JA.md) explains how an algebraic degree bound plus coefficient computation proves a whole infinite family. The independent finite comparisons have a separate evidentiary role.
+
+E1, I1, and B1 have mathematical proof text and fresh internal reviews. Lean checks named algebraic lemmas. [Reproduction and evidence labels](REPRODUCE.md) · [Unresolved and held results](OPEN.md)

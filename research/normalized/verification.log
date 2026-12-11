@@ -1,0 +1,41 @@
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'MarkovNormalizedAlgebra.symmetric_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovNormalizedAlgebra.kernel_derivative_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovNormalizedAlgebra.tilted_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovNormalizedAlgebra.tilt_numerical_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovNormalizedAlgebra.binomial_margin_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exact signed cutoff: 180 Laurent products, 1640 nonzero coefficients (754 positive).
+All factorial minors for A=2, m=1: D >= 3 (2 exact polynomial certificates).
+All factorial minors for A=2, m=2: D >= 5 (6 exact polynomial certificates).
+All factorial minors for A=3, m=3: D >= 10 (10 exact polynomial certificates).
+All factorial minors for A=4, m=5: D >= 21 (18 exact polynomial certificates).
+All factorial minors for A=2, m=10: D >= 21 (38 exact polynomial certificates).
+All factorial minors for A=10, m=10: D >= 101 (38 exact polynomial certificates).
+Universal order-four differential identities in Z[A,D,u]: PASS
+derivative: monomials=113, degree=11, constant=84480, minimum_coefficient=16; PASS
+c0: monomials=89, degree=10, constant=44049, minimum_coefficient=8; PASS
+resultant: monomials=515, degree=21, constant=9119127825, minimum_coefficient=256; PASS
+m2: monomials=12, degree=4, constant=65, minimum_coefficient=8; PASS
+Combined first-ULC certificate sha256=cdf24494249cf769dbf9899f8d50582a8d5104258b22cd81e71d515694c6c5bc
+Rational t-jets of lambda and boundary/scattering factor: PASS
+Independent rational jets and positive transfers: 252 cases; geometric subset oracles: 9; large probes: 3; minimum first ULC slack=16; PASS
+First-resonance principal-channel obstruction (A,m,D)=(2,2,3): g=(32,-4,24), first ULC slack=-1520; PASS
+First ULC and normalized n=1: all integer A>=2,m>=1,D>A*m. PASS
+No all-j numerator ULC or all-n normalized-LC theorem is asserted.
+First resonance, normalized n=1: 18 finite boundary certificates, minimum 1152; general inequality elsewhere.
+First resonance, normalized n=2: 21573/22137 positive Newton coefficients, all nonnegative, all constants positive.
+Generic implication counterexample g=(1, 10, 100): normalized delta_1 < 0 for 
+  (M,n,integer slack) = [(3, 1, -440), (4, 1, -750), (5, 1, -1140), (8, 1, -2790)].
+Seeded positive LC triples: 1/300 failed normalized LC at M=3; first=((6, 20, 66), (1, -416)).
+Independent subset oracle: 27 reduced phases, 176 occupancy numerators matched exactly (D<=9).
+Phase reflection A<->D-A: 149 exact numerator reversals matched.
+Markov phase sweep (all occupancies): 627 phases, 19020 rows, 228240 exact normalized minors through n<=12 (per-row bound).
+  ordinary numerator-LC failure: none
+  j!g_j-LC failure: none; smallest slack=(4, 2, 1, 2)
+  reflected factorial-LC failure: none; smallest slack=(96, 3, 1, 2)
+  normalized Q minor failure: none
+Markov phase sweep (all occupancies): 16 phases, 1168 rows, 195424 exact normalized minors through n<=458 (per-row bound).
+  ordinary numerator-LC failure: none
+  j!g_j-LC failure: none; smallest slack=(94, 47, 2, 47)
+  reflected factorial-LC failure: none; smallest slack=(38160, 47, 2, 46)
+  normalized Q minor failure: none

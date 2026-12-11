@@ -1,0 +1,7 @@
+'MarkovJacobiAlgebra.truncated_cutoff_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.truncated_cutoff_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.choose_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.combine_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.quadratic_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.convolution_margin_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.positive_interface_increment_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]

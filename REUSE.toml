@@ -1,0 +1,22 @@
+version = 1
+
+# Path-based licensing for original project material.
+# See RIGHTS.md for third-party material and the scope of the grant.
+
+[[annotations]]
+path = ["**.py", "**.sh", "**.lean"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "AIMath contributors"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["**.md", "LICENSE"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "AIMath contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+[[annotations]]
+path = ["SHA256SUMS", "CITATION.cff", "**.log", "REUSE.toml", ".gitignore", "lean-toolchain"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "AIMath contributors"
+SPDX-License-Identifier = "CC0-1.0"

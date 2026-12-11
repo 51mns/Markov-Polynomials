@@ -1,0 +1,16 @@
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'MarkovQuantitative.tube_contraction_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovQuantitative.tube_invariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovQuantitative.gaussian_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovQuantitative.exponential_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+2/3: height 1 at (1, 2), coefficient 4.
+2/11: height 1 at (1, 6), coefficient 4.
+3/5: height 1 at (2, 2), coefficient 4.
+5/7: height 1 at (3, 3), coefficient 4.
+7/17: height 1 at (5, 5), coefficient 4.
+8/13: height 1 at (5, 5), coefficient 4.
+13/18: height 1 at (8, 7), coefficient 4.
+13/34: height 1 at (5, 21), coefficient 4.
+21/34: height 1 at (13, 13), coefficient 4.
+34/55: height 1 at (13, 34), coefficient 4.
+Full tangent gauge, height truncation and thin-strip claims matched direct integer matrix products at 12 fractions.

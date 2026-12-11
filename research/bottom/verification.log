@@ -1,0 +1,13 @@
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'MarkovBottomBounds.discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovBottomBounds.second_bottom_first_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovBottomBounds.second_bottom_second_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovBottomBounds.arithmetic_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovBottomBounds.long_runs_third_bottom_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovBottomBounds.long_runs_tail_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovBottomBounds.one_defect_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovBottomBounds.one_defect_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovBottomBounds.one_defect_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+Matrix matches: 326 full gap expansions, 323 second-bottom, 161 third-bottom with b>2a, 14 third-bottom with b=a+2.
+Signed connected formulas: 311 exact cases, opposite three-label contrasts at 3/5.
+3/5 generating polynomial and positive log curvature at x=y=1 verified.

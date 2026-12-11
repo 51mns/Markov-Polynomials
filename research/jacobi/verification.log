@@ -1,0 +1,33 @@
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'MarkovJacobiAlgebra.choose_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.combine_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.quadratic_discriminant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.convolution_margin_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkovJacobiAlgebra.positive_interface_increment_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase A=1 run factorization matched shear numerators in 496 complete numerator polynomials; supplied convolution formula matched 12400 coefficients through n=24.
+Phase A=D-1 run formula matched 496 complete numerator polynomials; independent cut-cost subset oracle matched 329 phase/occupancy polynomials (D<=12).
+All-phase reciprocal reflection matched 6719 occupancies; phase D-1 cross-phase bit-complement matched 495 occupancies.
+A=2 finite search: 20 odd denominators through D=41, 420 occupancies, 10080 actual-series minors through n=24.
+  first numerator log-concavity failure: none
+  first actual-series minor failure: none
+  smallest tested actual-series minor: (144, 3, 1, 1)
+Central slope/occupancy search: 912 minors for A=(D±1)/2, m=(D-1)/2; first failure: none.
+  center D=5, A=2, m=2: g0..g2=(32, 68, 56), Delta(n=1)=17680
+  center D=5, A=3, m=2: g0..g2=(4, 56, 68), Delta(n=1)=3856
+  center D=7, A=3, m=3: g0..g2=(8, 244, 688), Delta(n=1)=66704
+  center D=7, A=4, m=3: g0..g2=(52, 456, 792), Delta(n=1)=349584
+  center D=9, A=4, m=4: g0..g2=(124, 2064, 6644), Delta(n=1)=5914256
+  center D=9, A=5, m=4: g0..g2=(8, 556, 3968), Delta(n=1)=314768
+  center D=11, A=5, m=5: g0..g2=(12, 1520, 18320), Delta(n=1)=2279440
+  center D=11, A=6, m=5: g0..g2=(176, 5644, 36224), Delta(n=1)=36806672
+  center D=13, A=6, m=6: g0..g2=(328, 16956, 169200), Delta(n=1)=305847696
+  center D=13, A=7, m=6: g0..g2=(12, 2704, 56396), Delta(n=1)=7033744
+  center D=15, A=7, m=7: g0..g2=(16, 5804, 181792), Delta(n=1)=32101136
+  center D=15, A=8, m=7: g0..g2=(428, 35472, 563320), Delta(n=1)=1246379792
+Full Markov cutoff: 19 in-cutoff heights match strip coefficients. At D=3, a=10/11, h=10: phase-1 actual/strip=38/40, phase-(D-1) actual/strip=328/328; using actual phase-1 coefficients gives conjugated value 326, not 328.
+Exact phase ±1 first-window corrections: 660; crossing minors: 770.
+Rational t-jets of lambda and boundary/scattering factor: PASS
+Independent full transfers=105, geometric masks=21, dominant-channel evaluations=165: PASS
+Exact equal-block third-order recurrence identities=15: PASS
+Original Cohn-matrix physical strip coefficients=18: PASS
+All q>=m>=1: 30 positive Newton coefficients per minor, constants=(16,144), degree<=10; sha256=a05235b6b040a405452baff010b7f469edab11e6021e1c5f9422e1450a143ebe: PASS

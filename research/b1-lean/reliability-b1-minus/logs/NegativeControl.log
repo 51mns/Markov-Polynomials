@@ -1,0 +1,5 @@
+Negative control for cutoff_plus_scalar (Lean 4.24.0).
+In a temporary copy, the final constant of the claimed scalar expression was changed from -2 to -3.
+Lean exited with status 1 and left the following goal:
+PlusCutoffScalar.lean:206:45: error: unsolved goals
+⊢ -(↑q * ↑j * ↑d * 4) + (↑q * ↑j ^ 2 * 8 - ↑j * 8) = -(↑q * ↑j * ↑d * 4) + (↑q * ↑j ^ 2 * 8 - ↑j * 12)

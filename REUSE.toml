@@ -16,7 +16,7 @@ SPDX-FileCopyrightText = "AIMath contributors"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
-path = ["SHA256SUMS", "CITATION.cff", "**.log", "REUSE.toml", ".gitignore", "lean-toolchain"]
+path = ["SHA256SUMS", "**/SHA256SUMS", "**/DEPENDENCIES.sha256", "CITATION.cff", "**.log", "REUSE.toml", ".gitignore", "lean-toolchain"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "AIMath contributors"
 SPDX-License-Identifier = "CC0-1.0"

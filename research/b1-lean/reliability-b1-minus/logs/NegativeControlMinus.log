@@ -1,0 +1,7 @@
+Negative control for cutoff_minus_scalar_last (Lean 4.24.0).
+In a temporary copy of MinusCutoffTop.lean, the constant inside the
+parentheses of the claimed correction was changed from +2 to +3.
+Lean exited with status 1 and left the following goal:
+B1WrongCutoff.lean:468:48: error: unsolved goals
+⊢ 8 - ↑d * 8 + ↑d * ↑p * 12 + (-(↑d ^ 2 * ↑p * 4) - ↑p * 8) =
+    12 - ↑d * 12 + ↑d * ↑p * 12 + (-(↑d ^ 2 * ↑p * 4) - ↑p * 8)

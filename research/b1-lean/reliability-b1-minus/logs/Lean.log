@@ -1,0 +1,216 @@
+../reliability-phase/lean/CutoffRatio.lean: OK
+../reliability-next/lean/NormalizedConvolution.lean: OK
+../reliability-next/build_missing.py: OK
+../reliability-next/lean/RolleInterval.lean: OK
+../reliability-next/lean/RodriguesIdentity.lean: OK
+../reliability-next/lean/JacobiRoots.lean: OK
+../reliability-next/lean/StripNumerator.lean: OK
+../reliability-next/lean/SplitSeries.lean: OK
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+Mathlib f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+'AIMath.Markov.cutoff_kernel_step_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cutoff_shift_ratio_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.negativeBinomial_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cutoff_negative_binomial_kernel_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cutoff_add_linear_factor_minor' depends on axioms: [propext, Classical.choice, Quot.sound]
+../reliability-next/lean/NormalizedConvolution.lean:196:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'AIMath.Markov.normalizedProduct_positiveLC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.normalize_factoredSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.factored_negative_binomial_positiveLC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.factored_negative_binomial_strictLC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.normalized_series_cutoff_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.derivative_real_splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.rodrigues_seed_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.rodrigues_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.jacobiStrip_splits_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'AIMath.Markov.stripNumerator_splits_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.factor_series_of_negative_roots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.explicit_strip_coefficients_strictLC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.reversed_strip_coefficients_strictLC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.height_fiber_in_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.heightProjection_apply_in_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.height_fiber_unique_first_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.height_zero_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.tangential_height_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.gauge_letter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.gauge_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.shearProduct_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.height_transfer_to_shears' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cohn_uv_height_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cohn_uv_coeff_in_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.upper_lower_commute_of_mul_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.compress_shear_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.coeff_eq_of_cutoff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.map_compress_shear_below_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.compress_shear_coeff_below_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.alternating_heights_pairwise' depends on axioms: [propext, Quot.sound]
+'AIMath.Markov.alternating_block_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.alternating_block_coeff_below_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.blocks_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.blocks_below_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cohn_coeff_eq_compressed_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.zero_residue_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.zero_residue_series_strictLC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.block_residue_start' depends on axioms: [propext]
+'AIMath.Markov.block_residue_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.block_residue_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.block_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_balanced_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_block_prefix_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_eq_compressed_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.blockLower_telescopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.blockUpper_telescopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.geometricKernel_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.block_arguments_below_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.residue_blocks_below_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.residue_step_below_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_eq_residue_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.path_height_modEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.occupancy_residue_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.occupied_path_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.residueStrip_eq_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_eq_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.occupied_path_common_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.occupancy_band_quotient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.strip_eq_occupancy_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_eq_occupancy_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.complementary_path_heights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.complementary_path_quotients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.occupancy_band_phase_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.path_switches_and_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.phase_one_quotient_runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.phase_one_path_numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.fullBand_coeff_eq_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_eq_band_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_eq_single_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.tail_class_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.phase_one_band_switch_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.phase_one_band_eq_jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.stripNumerator_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.phase_minus_one_band_eq_jacobi_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.jacobi_band_strictLC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.lowerWord_mediant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.lowerWord_eq_endpoints' depends on axioms: [propext, Quot.sound]
+'AIMath.Markov.fareyWord_eq_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.fareyLabel_covers_combinations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.farey_path_of_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cohnInteriorW_at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.evw_cohn_entry_mul_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.evw_cohn_entry_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.integer_band_strictLC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.zero_and_full_band_numerators' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_eq_full_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.integer_full_band_strictLC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.diagonal_minor_inside_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cohn_coefficient_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_height_projection_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_eq_zero_at_negative_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_endpoints_coeff_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_axis_next_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.coordinate_minors_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.diagonal_heights_actual' depends on axioms: [propext, Quot.sound]
+'AIMath.Markov.diagonal_minor_lower_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.diagonal_minor_upper_below_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.first_cutoff_single_insertion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_first_cutoff_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_projection_coeff_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_first_cutoff_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.residueStrip_coeff_eq_rationalBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_first_cutoff_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.height_cutoff_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_at_cutoff_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_at_cutoff_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_at_cutoff_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.evw_exchange_eq_internal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cohnUVW_homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cohnUVW_dehom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cohnUVW_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.evw_coefficient_eq_cohn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.evw_b1_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_block_cutoff_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.alternating_orderRemainder_low_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.alternatingPolynomialProduct_orderCorrection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_cutoff_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_coeff_at_cutoff_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_cutoff_explicit_insertion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.diagonalBandCoeff_strictLC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.diagonal_minor_cutoff_of_nonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.evw_b1_of_nonpositive_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.rationalBandCoeff_eq_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.diagonal_minor_upper_at_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.plus_cutoff_zero_large_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.plus_cutoff_zero_three_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cutoff_binomial_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cutoff_minor_of_leading_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.plus_cutoff_interior_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.minus_cutoff_interior_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.minus_cutoff_zero_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cutoff_plus_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cutoff_plus_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cutoff_minus_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cutoff_minus_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cutoff_plus_forward_lower_upper_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cutoff_minus_forward_upper_lower_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'AIMath.Markov.windowReference_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.windowInsertion_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.plus_windowPairs_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.plus_signedPairs_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cutoff_plus_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_plus_cutoff_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.plus_interior_band_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.diagonal_minor_plus_interior_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.evw_b1_plus_interior_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.plus_zero_series_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.diagonal_minor_plus_zero_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.evw_b1_plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.minus_internal_window_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.minus_internal_window_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.minus_endpoint_window_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.minus_endpoint_window_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.minus_insertion_below_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.minus_insertion_interior_poly_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.cutoff_minus_scalar_below_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.christoffel_minus_coeff_at_interior_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.diagonal_minor_minus_interior_nonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.minus_zero_series_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.minus_interior_series_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.diagonal_minor_minus_interior_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean/MinusCutoffTop.lean:150:96: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MinusCutoffTop.lean:195:69: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MinusCutoffTop.lean:201:94: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MinusCutoffTop.lean:226:65: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MinusCutoffTop.lean:233:95: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+lean/MinusCutoffTop.lean:516:38: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'AIMath.Markov.cutoff_minus_scalar_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.evw_b1_minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.evw_b1_projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.evw_b1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AIMath.Markov.evw_b1_all_reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+Source audit PASS (53 Lean files).
+Declaration audit PASS (171 declarations).

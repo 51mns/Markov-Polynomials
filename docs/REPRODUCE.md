@@ -21,7 +21,7 @@ Core replays the interior entropy/interior comparison algebra and transfer diagn
 ## What each kind of evidence establishes
 
 - **Hand proof** gives the universal or asymptotic statement, including its hypotheses. The complex contraction, pressure limit, saddle point, Fourier integrals and Legendre transform are proved in prose.
-- **Lean replay** checks named algebraic lemmas in the distributed sources. Inspect the printed axiom lists in [the clean log](../logs/REPLAY.log). These modules do not encode the complete analytic proofs.
+- **Lean replay** checks named algebraic lemmas in the distributed sources. Inspect the printed axiom lists in [the clean log](../logs/REPLAY.log). These modules do not encode the complete analytic proofs. The separate [B1 supplement](../research/b1-lean/README.md) provides a complete replay for the B1 theorem only.
 - **Exact polynomial certificate** evaluates every coefficient in a proven finite basis, with degree bounds established before interpolation. Its strength depends on the written identification and domain reduction.
 - **Finite check** independently compares formulas or data on specified inputs. Floating-point saddle diagnostics are labeled numerical and have no proof role.
 

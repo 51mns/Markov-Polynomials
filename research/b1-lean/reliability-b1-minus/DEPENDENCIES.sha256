@@ -1,0 +1,8 @@
+65f6a82073471646c95bcbc83c4cbd41a078c5c5a63d71fe159c63a67623ebc4  ../reliability-phase/lean/CutoffRatio.lean
+c5923b9f8409df36976f728d6c4132e3f9025cb92cc8f35d1a92fcdb4ea5463c  ../reliability-next/lean/NormalizedConvolution.lean
+eebe2d93c9b77b6d620facabf928f170035cc55d86be46979265bce0d20b2ca0  ../reliability-next/build_missing.py
+20fcd2bc3930685ba81d25eb157e1bf31fe35deddebe989be1b707340070cdcb  ../reliability-next/lean/RolleInterval.lean
+82d5b8c2f8116d7fe90e50ff6e4ba92299cdb9bc3ea65e5a26d4e323d40a8185  ../reliability-next/lean/RodriguesIdentity.lean
+f48eb771955a76e017cbf593e5a2bf93523de9fba85d94857bb3b5b6d5ad8f95  ../reliability-next/lean/JacobiRoots.lean
+93573221b804ef9d9fb64e5a12b63ab4bd4e16e10bd24e727082eba0533ececc  ../reliability-next/lean/StripNumerator.lean
+dc573513b156df9044ed38305e0a5188d50c5cadc951a6329f4b25f4ee3b199d  ../reliability-next/lean/SplitSeries.lean

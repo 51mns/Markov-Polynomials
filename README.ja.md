@@ -4,7 +4,7 @@
 
 [English](README.md)
 
-> **研究公開版 v1.0.0・外部査読未実施。** E1・I1・B1 の証明は手証明で、Lean で検証したのは関連する代数補題です。
+> **v1.0.0 を基にした研究スナップショット・外部査読未実施。** E1・I1・B1 の元の証明は手証明です。このスナップショットでは [B1 全体の Lean 形式証明](research/b1-lean/README.md) を追加し、E1・I1 の完全形式化は主張していません。
 
 主成果は、極限傾きを固定したときに、Markov 多項式の係数エントロピーが近似列によらず定まることです。極限 Newton 多角形の内部で、エントロピーは係数の二つの座標について厳密凹かつ実解析的です。Evans–Veselov–Winn の第7節の漸近的な問いに対応します。**同論文の係数対数凹性予想6.3は未解決です。** [原論文](https://armj.math.stonybrook.edu/Articles/250708-Winn/index.html)
 
@@ -17,7 +17,7 @@
 | 結果 | 現在の範囲 | 限界 |
 | --- | --- | --- |
 | I1: 内部の最終的な対数凹性 | 相対境界距離 `δ > 0` を固定すると、Newton 多角形の境界から十分離れたすべての係数で、三方向の隣接小行列式が転送語に一様に狭義正となります。`0 < δ ≤ 1` に対する十分条件は `L ≥ exp(800/δ)` です。[I1 の記述](docs/THEOREMS.md#i1-eventual-interior-log-concavity) · [証明と上限](research/middle/REPORT_JA.md) · [定量的主張](research/frontier/QUANTITATIVE_JA.md) · [内部レビュー](reviews/ENTROPY.md) | 内部に限り、境界や閾値未満の全長を扱いません。 |
-| B1: 斜め帯の最初の二剰余 | `D = b−a`、`2 ≤ D < a`、`a ≡ ±1 (mod D)` とする。支持内の中心で帯の高さが `0 < h < a` なら、最初の切断が起こる場合を含め三方向の隣接小行列式が狭義正となります。[B1 の記述](docs/THEOREMS.md#b1-two-residues-of-the-slanted-strip) · [因子分解](research/jacobi/REPORT_JA.md) · [切断証明](research/jacobi/INTERFACE_JA.md) · [内部レビュー](reviews/BOUNDARY.md) | 定理が扱う剰余類はこの二つに限られます。 |
+| B1: 斜め帯の最初の二剰余 | `D = b−a`、`2 ≤ D < a`、`a ≡ ±1 (mod D)` とする。支持内の中心で帯の高さが `0 < h < a` なら、最初の切断が起こる場合を含め三方向の隣接小行列式が狭義正となります。[B1 の記述](docs/THEOREMS.md#b1-two-residues-of-the-slanted-strip) · [因子分解](research/jacobi/REPORT_JA.md) · [切断証明](research/jacobi/INTERFACE_JA.md) · [内部レビュー](reviews/BOUNDARY.md) · [形式証明](research/b1-lean/README.md) | 定理が扱う剰余類はこの二つに限られます。 |
 
 ### 追加の部分的な範囲
 
@@ -44,7 +44,7 @@
 - [レビュー記録](reviews/README.md)
 - [ファイルチェックサム](SHA256SUMS)
 
-エントロピーと内部の係数比較は手証明です。Lean の検証対象は再現ログに列挙した代数補題です。厳密な有限証明書と有限検算の範囲は、再現手順に記載しています。記録したレビューは内部レビューで、外部査読は未完了です。 [Lean 再現ログ](logs/REPLAY.log)
+エントロピーと内部の係数比較は手証明です。従来の再現ログは代数補題の検証を記録しています。B1 の完全形式化は [別の再現手順](research/b1-lean/README.md) にまとめました。厳密な有限証明書と有限検算の範囲は、再現手順に記載しています。記録したレビューは内部レビューで、外部査読は未完了です。 [Lean 再現ログ](logs/REPLAY.log)
 
 ### 帰属と AI の利用
 

@@ -4,7 +4,7 @@
 
 [日本語](README.ja.md)
 
-> **Research release v1.0.0 · No external peer review.** E1, I1 and B1 use handwritten proofs. Lean checks supporting algebraic lemmas.
+> **Research snapshot based on v1.0.0 · No external peer review.** The original text gives hand proofs for E1, I1 and B1. This snapshot adds a [complete Lean proof of B1](research/b1-lean/README.md); E1 and I1 are not claimed fully formalized in this snapshot.
 
 The main result is a sequence-independent entropy limit for Markov polynomial coefficients at a fixed limiting slope. The entropy is strictly concave and real analytic in the two interior coefficient coordinates. This addresses the asymptotic questions in §7 of Evans–Veselov–Winn. **Their coefficient log-concavity Conjecture 6.3 remains open.** [Source paper](https://armj.math.stonybrook.edu/Articles/250708-Winn/index.html)
 
@@ -17,7 +17,7 @@ Fix a limiting slope `α ∈ [0,1]`. For reduced `aₙ/bₙ → α` with `bₙ �
 | Result area | Current scope | Limit |
 | --- | --- | --- |
 | I1: Eventual interior log-concavity | For each fixed relative boundary distance `δ > 0`, all three neighboring coefficient minors are strictly positive sufficiently far inside the Newton polygon, uniformly over the transfer words. A sufficient bound for `0 < δ ≤ 1` is `L ≥ exp(800/δ)`. [I1 statement](docs/THEOREMS.md#i1-eventual-interior-log-concavity) · [Proof and bound](research/middle/REPORT_JA.md) · [Quantified statement](research/frontier/QUANTITATIVE_JA.md) · [Internal review](reviews/ENTROPY.md) | Interior only; not a result for the boundary or for every length below the threshold. |
-| B1: First two slanted-strip residues | For `D = b−a`, `2 ≤ D < a`, and `a ≡ ±1 (mod D)`, every supported center with strip height `0 < h < a` has three strictly positive neighboring minors, including the first cutoff when it occurs. [B1 statement](docs/THEOREMS.md#b1-two-residues-of-the-slanted-strip) · [Factorization](research/jacobi/REPORT_JA.md) · [Cutoff proof](research/jacobi/INTERFACE_JA.md) · [Internal review](reviews/BOUNDARY.md) | Covers only these two residue classes. |
+| B1: First two slanted-strip residues | For `D = b−a`, `2 ≤ D < a`, and `a ≡ ±1 (mod D)`, every supported center with strip height `0 < h < a` has three strictly positive neighboring minors, including the first cutoff when it occurs. [B1 statement](docs/THEOREMS.md#b1-two-residues-of-the-slanted-strip) · [Factorization](research/jacobi/REPORT_JA.md) · [Cutoff proof](research/jacobi/INTERFACE_JA.md) · [Internal review](reviews/BOUNDARY.md) · [Formal proof](research/b1-lean/README.md) | Covers only these two residue classes. |
 
 ### Additional partial regimes
 
@@ -44,7 +44,7 @@ This repository concerns the arithmetic coefficient problem in the source paper 
 - [Review record](reviews/README.md)
 - [File checksums](SHA256SUMS)
 
-The entropy and interior comparison arguments use hand proofs. Lean verifies named algebraic lemmas in the [replay log](logs/REPLAY.log); it does not formalize the full entropy or saddle-point analysis. Exact finite certificates and finite diagnostic runs each have an explicit scope in the reproduction guide. The reviews were conducted internally, and external peer review is pending.
+The entropy and interior comparison arguments use hand proofs. Lean verifies named algebraic lemmas in the [replay log](logs/REPLAY.log); it does not formalize the full entropy or saddle-point analysis. B1 uses the separate [complete Lean replay](research/b1-lean/README.md). Exact finite certificates and finite diagnostic runs each have an explicit scope in the reproduction guide. The reviews were conducted internally, and external peer review is pending.
 
 ### Attribution and AI use
 

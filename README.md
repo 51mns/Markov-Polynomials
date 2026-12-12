@@ -8,6 +8,12 @@
 
 The main result is a sequence-independent entropy limit for Markov polynomial coefficients at a fixed limiting slope. The entropy is strictly concave and real analytic in the two interior coefficient coordinates. This addresses the asymptotic questions in §7 of Evans–Veselov–Winn. **Their coefficient log-concavity Conjecture 6.3 remains open.** [Source paper](https://armj.math.stonybrook.edu/Articles/250708-Winn/index.html)
 
+## English preprint
+
+[Read the PDF](paper/markov.pdf) · [LaTeX](paper/markov.tex) · [Coordinate checks and build instructions](paper/README.md)
+
+The new manuscript combines E1 and I1. Section 8 explains where the separate B1 strip result applies. The finite checks reproduce the marked-path and matrix normalizations at 21 reduced slopes.
+
 ## Main result: interior entropy
 
 Fix a limiting slope `α ∈ [0,1]`. For reduced `aₙ/bₙ → α` with `bₙ → ∞`, let the scaled coefficient coordinates converge to a point of the open limiting Newton polygon. The coefficients are eventually positive and `bₙ⁻¹ log Aᵢⱼ` converges to a function of the slope and the limiting coordinates alone. At fixed `α`, its Hessian in the coefficient coordinates is negative definite. [Exact statement](docs/THEOREMS.md#e1-interior-entropy) · [Hand proof](research/entropy_review/ENTROPY_MANUSCRIPT.md) · [Internal proof review](reviews/ENTROPY.md)

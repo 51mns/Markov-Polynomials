@@ -8,6 +8,12 @@
 
 主成果は、極限傾きを固定したときに、Markov 多項式の係数エントロピーが近似列によらず定まることです。極限 Newton 多角形の内部で、エントロピーは係数の二つの座標について厳密凹かつ実解析的です。Evans–Veselov–Winn の第7節の漸近的な問いに対応します。**同論文の係数対数凹性予想6.3は未解決です。** [原論文](https://armj.math.stonybrook.edu/Articles/250708-Winn/index.html)
 
+## 英文プレプリント
+
+[PDF](paper/markov.pdf) · [TeX原稿](paper/markov.tex) · [検算と再現手順](paper/README.md)
+
+E1とI1を一つの原稿にまとめ、B1の境界帯がどこを補うかを第8節で説明しています。検算スクリプトは既約分数21件で経路の重みと行列の正規化を照合します。
+
 ## 主成果　内部エントロピー
 
 極限傾き `α ∈ [0,1]` を固定します。既約分数 `aₙ/bₙ → α`、`bₙ → ∞` とし、尺度化した係数座標は開いた極限 Newton 多角形の内部へ収束するとします。対応する係数は十分先で正となり、`bₙ⁻¹ log Aᵢⱼ` は傾きと極限の係数座標だけで決まる値に収束します。傾きを固定したときの係数座標に関する Hessian は負定値です。 [正確な定理文](docs/THEOREMS.md#e1-interior-entropy) · [手証明](research/entropy_review/ENTROPY_MANUSCRIPT.md) · [内部レビュー](reviews/ENTROPY.md)

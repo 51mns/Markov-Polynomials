@@ -2,7 +2,7 @@
 
 [Read the preprint](markov.pdf) · [Edit the LaTeX source](markov.tex) · [Project sources](https://github.com/51mns/Markov-Polynomials/tree/0e35ae7ebf861b6422177eba688a02e825d5d84a)
 
-AIMath Project, 12 December 2026. Research direction and coordination by なしみるく. AI-assisted work, without external peer review.
+Preprint · 12 December 2026 · Not peer reviewed
 
 Theorem 1 treats entropy for denominators tending to infinity and limiting sites strictly inside the scaled polygon. Theorem 8 gives interior log-concavity for the three coefficient directions under the explicit distance and length conditions. The boundary-strip result is discussed separately in Section 8. The full log-concavity conjecture remains open in this work.
 

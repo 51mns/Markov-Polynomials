@@ -1,8 +1,6 @@
 # Markov 多項式の係数エントロピー
 
-*[AIMath Research](https://github.com/51mns/AIMath-Research) の一部 · AI を利用した数学研究*
-
-[English](README.md)
+[English](README.md) · [論文PDF](paper/markov.pdf) · [定理一覧](docs/THEOREMS.md) · [再現手順](docs/REPRODUCE.md) · [AIMath Research](https://github.com/51mns/AIMath-Research)
 
 > **v1.0.0 を基にした研究スナップショット・外部査読未実施。** 元のリリースには手証明を収録しています。その後の Lean 4 補足資料では、[E1：内部のエントロピー](formalization/e1/README.md)、[I1：内部の漸近的対数凹性](research/i1_lean/README.md)、[B1：剰余 ±1 の斜め帯](research/b1-lean/README.md) を各定理の記載範囲で形式検証しました。v1.0.0 のタグは変更していません。
 
@@ -51,10 +49,6 @@ E1とI1を一つの原稿にまとめ、B1の境界帯がどこを補うかを�
 - [ファイルチェックサム](SHA256SUMS)
 
 [従来の Lean 再現ログ](logs/REPLAY.log) は代数補題を対象とし、エントロピーや鞍点解析全体の形式化ではありません。後から公開した形式証明の仮定と再現手順は [E1](formalization/e1/README.md)、[I1](research/i1_lean/README.md)、[B1](research/b1-lean/README.md) を参照してください。厳密な有限証明書と有限検算には、それぞれ明示した適用範囲があります。外部査読は未実施です。
-
-### 帰属と AI の利用
-
-引用名義は **AIMath Project** です。**なしみるく**は人間の貢献者として、研究方針の策定とプロジェクト運営を担当しました。証明探索と原稿の作成支援、内部検証、Lean 証明と Python 検算の実装支援に AI を利用しました。研究内容と主張には人間の貢献者が責任を負います。
 
 ### 引用と権利
 

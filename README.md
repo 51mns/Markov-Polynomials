@@ -1,10 +1,8 @@
 # The Entropy of Markov Polynomial Coefficients
 
-*Part of [AIMath Research](https://github.com/51mns/AIMath-Research) · AI-assisted mathematics*
+[日本語](README.ja.md) · [Paper](paper/markov.pdf) · [Theorems](docs/THEOREMS.md) · [Reproduction](docs/REPRODUCE.md) · [AIMath Research](https://github.com/51mns/AIMath-Research)
 
-[日本語](README.ja.md)
-
-> **Research snapshot based on v1.0.0 · No external peer review.** The original release gives hand proofs. Later, separate Lean 4 supplements formalize the stated results for [E1 interior entropy](formalization/e1/README.md), [I1 eventual interior log-concavity](research/i1_lean/README.md), and [B1 slanted-strip residues ±1](research/b1-lean/README.md). The v1.0.0 tag is unchanged.
+> **Research snapshot based on v1.0.0 · No external peer review.** The original release contains written proofs. Later, separate Lean 4 supplements formalize the stated results for [E1 interior entropy](formalization/e1/README.md), [I1 eventual interior log-concavity](research/i1_lean/README.md), and [B1 slanted-strip residues ±1](research/b1-lean/README.md). The v1.0.0 tag is unchanged.
 
 The main result is a sequence-independent entropy limit for Markov polynomial coefficients at a fixed limiting slope. The entropy is strictly concave and real analytic in the two interior coefficient coordinates. This addresses the asymptotic questions in §7 of Evans–Veselov–Winn. **Their coefficient log-concavity Conjecture 6.3 remains open.** [Source paper](https://armj.math.stonybrook.edu/Articles/250708-Winn/index.html)
 
@@ -51,10 +49,6 @@ This repository concerns the arithmetic coefficient problem in the source paper 
 - [File checksums](SHA256SUMS)
 
 The [original replay log](logs/REPLAY.log) covers supporting algebraic lemmas, not the full entropy or saddle-point analysis. For the later formal results and exact hypotheses, see the separate replay guides for [E1](formalization/e1/README.md), [I1](research/i1_lean/README.md), and [B1](research/b1-lean/README.md). Exact finite certificates and diagnostic runs have their own scope in the reproduction guide. External peer review has not been conducted.
-
-### Attribution and AI use
-
-Cite the work under **AIMath Project**. **なしみるく** contributed the human research direction and project coordination. AI systems assisted with proof exploration and drafting, internal verification, and implementation of Lean proofs and Python checks. The human contributors are responsible for the research claims.
 
 ### Citation and rights
 

@@ -17,4 +17,4 @@ shasum -a 256 -c SHA256SUMS
 
 The optional `E1_MATHLIB_CACHE` may point to matching Mathlib objects. No E1 project object is reused. The audited run built all 80 modules with no errors, warnings, or `sorryAx`. The terminal axioms are `propext`, `Classical.choice`, and `Quot.sound`.
 
-Credit: AIMath Project; AI tools assisted proof development and formalization. This package reports a Lean kernel check, not peer review. See `PROVENANCE.md` and `RIGHTS.md`.
+The Lean kernel check covers the declarations listed above. This result has not undergone external peer review. See [provenance](PROVENANCE.md) and [rights](RIGHTS.md).

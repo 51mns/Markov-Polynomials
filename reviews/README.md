@@ -8,4 +8,4 @@
 | [Primary literature](../docs/LITERATURE.md) | EVW original problem, known results and directly related sources | Bounded priority search. Novelty remains provisional. |
 | [Clean replay](../logs/REPLAY.log) | Distributed proof algebra, transfer checks and certificates | Fresh local execution. The handwritten proofs and named Lean algebra lemmas have separate scope. |
 
-The proof reviewers are internal AI-assisted reviewers, with assignments distinct from the source authoring work they inspected. External peer review has not taken place.
+These checks are internal to the project. No external peer review has taken place.

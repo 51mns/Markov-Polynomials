@@ -18,4 +18,4 @@ shasum -a 256 -c SHA256SUMS
 
 The fixed snapshot's [clean replay](reliability-b1-minus/logs/Lean.log) records 53 Lean source files and 171 audited declarations, with only the standard axioms reported by Lean. The changed-formula negative controls are separate [plus-phase](reliability-b1-minus/logs/NegativeControl.log) and [minus-phase](reliability-b1-minus/logs/NegativeControlMinus.log) records; these are expected failures, not errors in the positive replay.
 
-The [internal proof review](reliability-b1-minus/REVIEW.ja.md) is not external peer review. The full Lean claim here concerns B1 only, not the E1 or I1 analytic arguments. Cite AIMath Project; なしみるく provided human research direction and project coordination. The development and internal review used AI assistance.
+The [internal proof review](reliability-b1-minus/REVIEW.ja.md) is not external peer review. The full Lean claim here concerns B1 only, not the E1 or I1 analytic arguments. [Citation](../../CITATION.cff) · [Rights](../../RIGHTS.md)
